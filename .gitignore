@@ -1,0 +1,19 @@
+# Generated MinerU parsing outputs
+mineru-output/
+
+# User-provided documents
+*.pdf
+
+# Local environment and secrets
+.env
+.env.*
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS/editor noise
+.DS_Store
+.vscode/
